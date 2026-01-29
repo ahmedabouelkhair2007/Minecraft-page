@@ -1,0 +1,100 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    color: rgb(132, 133, 135);
+    background-color: rgb(1, 163, 1);
+    font-size: 2rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 85px;
+    width: 100%;
+}
+
+.main {
+    width: 100%;
+}
+
+section p {
+    display: inline-block;
+    font-size: 25px;
+    padding: 6px;
+    background-color: rgb(213, 118, 16);
+    padding-top: 6px;
+    margin-top: -10px;
+    margin-bottom: 0px;
+
+}
+
+.tuto {
+    text-align: center;
+    color: rgb(132, 133, 135);
+    font-size: 2rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 85px;
+    width: 100%;
+    background-color: rgba(52, 53, 53, 0.875);
+    display: inline-block;
+    color: white;
+}
+
+section ul {
+    padding-left: 35px;
+    font-size: 22px;
+}
+
+.ul {
+    background-color: rgb(52, 53, 53);
+    color: white;
+}
+
+.first-level {
+    white-space: nowrap;
+    display: inline-block;
+}
+
+.villager {
+    width: 50%;
+}
+
+.Nether {
+    width: 50%;
+}
+
+.last-level {
+    white-space: nowrap;
+    width: 100%;
+    display: inline-block;
+}
+
+.wither {
+    width: 50%;
+}
+
+.enderdragon {
+    width: 50%;
+}
+footer a {
+    text-decoration: none;
+    font-size: 50px;
+    color: black;
+}
+
+a:hover {
+    color: green;
+}
+
+button {
+    display: block;
+    font-size: 30px;
+    cursor:pointer;
+    background-color: bisque;
+    margin: 0 3px;
+}
+button:hover {
+    background-color: black;
+    color: chartreuse;
+}
